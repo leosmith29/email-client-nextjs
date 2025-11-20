@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import "react-draft-wysiwyg/dist/react-draft-wysiwyg.css";
+// import "react-draft-wysiwyg/dist/react-draft-wysiwyg.css";
 import axios from 'axios';
 
 export const ContactUs = () => {    
