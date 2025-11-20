@@ -1,0 +1,4 @@
+User's requested file contents for /email-client/email-client/public/robots.txt:
+
+User-agent: *
+Disallow: /api/
